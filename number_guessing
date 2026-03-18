@@ -1,0 +1,16 @@
+import tkinter as tk
+from tkinter import simpledialog, messagebox
+
+root = tk.Tk()
+root.title("Greeting")
+root.geometry("x200") 
+root.withdraw()  
+
+name = simpledialog.askstring("Name", "What is your name?")
+
+if name :
+    messagebox.showinfo("Hello", f"Hello, {name}!")
+else:
+    messagebox.showinfo("Hello", "Hello, strange!")
+
+root .destroy()
